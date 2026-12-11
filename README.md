@@ -10,7 +10,7 @@ Live at: [florzytech.com](https://florzytech.com)
 - **Angular Material** for UI components
 - **SCSS** for styling — global theme variables in `apps/web/src/styles.scss`
 - **Vitest** for unit tests
-- Deployed to a self-hosted server via `./deploy-web.sh`
+- Deployed to a self-hosted server as a Docker image: every merge to `master` builds and deploys it automatically
 
 ## Commands
 
@@ -26,9 +26,6 @@ nx test web
 
 # Lint
 nx lint web
-
-# Deploy (build + scp to docker.lan)
-./deploy-web.sh
 ```
 
 ## Project Structure
