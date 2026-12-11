@@ -15,6 +15,11 @@ export class Home {
   testimonials = [
     {
       quote:
+        'Andrew is absolutely amazing! He fixed the HDMI port on our PS5 in only 4 hours! He went above and beyond to share the process and update us throughout the few hours it took him to replace the HDMI port. Very reasonable pricing and really nice guy!!!!',
+      author: 'Gigi',
+    },
+    {
+      quote:
         'I went to Florzy tech services for Liquid Metal Replacement and a deep clean for my PS5. I was able to drop it off and have it fixed within hours. Andrew not only does phenomenal work but he also is a friendly guy. There is no question where I\'d go for PlayStation repairs in the future. Highly recommend!',
       author: 'Jared',
     },
