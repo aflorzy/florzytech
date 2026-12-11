@@ -2,9 +2,10 @@
 @import '../../../styles.scss';
 
 .hero {
-  padding: 2rem 1rem;
-  min-height: 40vh;
-  background-image: url('/assets/controller-back.jpg');
+  padding: 1.5rem 1rem;
+  min-height: 32vh;
+  background-color: $muted;
+  background-image: url('/assets/controller-back-960.webp');
   background-position: center;
   background-size: cover;
   color: $text;
@@ -74,7 +75,9 @@
 }
 
 .services {
-  padding: 1.25rem;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
 }
 
 .services h2 {
@@ -146,12 +149,12 @@
 }
 
 .testimonials {
-  padding: 2.5rem 1.25rem;
+  padding: 2rem 1.25rem;
   background: $muted;
 
   h2 {
     text-align: center;
-    margin-bottom: 1.5rem;
+    margin: 0 0 1.25rem;
     font-size: 1.5rem;
     color: $text;
   }
@@ -160,7 +163,7 @@
     display: grid;
     grid-template-columns: 1fr;
     gap: 1rem;
-    max-width: 860px;
+    max-width: 1000px;
     margin: 0 auto;
 
     @media (min-width: 600px) {
@@ -198,6 +201,12 @@
   }
 }
 
+@media (min-width: 961px) {
+  .hero {
+    background-image: url('/assets/controller-back-1920.webp');
+  }
+}
+
 @media (min-width: 721px) {
   .hero h1 {
     font-size: 2.4rem;
@@ -208,14 +217,11 @@
   }
 
   .grid {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
   }
 
   .card {
-    max-width: 320px;
-    margin: 0 auto;
     border: 1px solid color.scale($border, $lightness: 20%);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
     transition:
